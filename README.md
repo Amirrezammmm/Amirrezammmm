@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Amir Reza Gudarzi  
+# Hi there 👋, I'm Amir Reza Goodarzi  
 
 🚀 **Front-end Developer** from Karaj, Iran  
 💻 Skilled in **HTML, CSS, JavaScript, React**  
